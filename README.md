@@ -1,2 +1,2 @@
 # laboratorio-Beetuin
-Laboratorio íder de Infraestructura y Arquitectura Cloud
+Laboratorio líder de Infraestructura y Arquitectura Cloud
